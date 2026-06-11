@@ -11,7 +11,6 @@ A modern, responsive dashboard that lets you trigger any n8n workflow via its we
 
 ![Dashboard Screenshot](./assets/screenshot.png)
 
-> Create an assets folder and place screenshot.png inside it.
 
 ---
 
@@ -257,8 +256,6 @@ npm run dev
 - Workflow grouping and categories
 
 ---
-
-## 👤 Author
 
 ## 👤 Author
 
