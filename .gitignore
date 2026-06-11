@@ -1,0 +1,9 @@
+# dependencies
+/node_modules
+
+# environment variables (contains webhook URLs)
+.env.local
+.env*.local
+
+# Next.js build output
+/.next

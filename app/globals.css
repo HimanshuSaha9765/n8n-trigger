@@ -1,0 +1,16 @@
+/* app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth transitions for the accordion */
+.workflow-form {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+.workflow-form.open {
+  max-height: 1000px; /* large enough */
+  opacity: 1;
+}
